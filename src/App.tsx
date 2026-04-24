@@ -127,7 +127,7 @@ function App() {
 
         <div className="relative z-10 w-full max-w-6xl mx-auto flex flex-col items-center gap-8">
           {/* Main Heading */}
-          <h1 className="text-xl sm:text-2xl md:text-3xl font-bold text-center whitespace-nowrap animate-fade-in">
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-center animate-fade-in px-2">
             <span className="text-white">Why Your Ads Aren't Scaling </span>
             <span className="text-[#4DC035]">(And How We Fix It)</span>
           </h1>
@@ -154,11 +154,25 @@ function App() {
           </div>
 
           {/* CTA Button */}
-          <div className="animate-fade-in-delayed-2">
+          <div className="animate-fade-in-delayed-2 flex flex-col items-center gap-4">
             <a href="https://calendly.com/usman-prestigemediapk/30min" target="_blank" rel="noopener noreferrer" className="group inline-flex px-10 py-4 bg-gradient-to-r from-[#4DC035] to-[#4DC035] rounded-full text-black font-bold text-lg transition-all duration-300 hover:shadow-lg hover:shadow-[#FFD700]/30 hover:scale-105 items-center gap-3 animate-jiggle">
-              Book free strategic call
+              Book free strategy call
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </a>
+            <ul className="flex flex-col sm:flex-row items-center gap-2 sm:gap-6">
+              <li className="flex items-center gap-1.5 text-white/50 text-xs sm:text-sm">
+                <svg className="w-3.5 h-3.5 text-[#4DC035] flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+                We'll analyze your ads and show what's missing
+              </li>
+              <li className="flex items-center gap-1.5 text-white/50 text-xs sm:text-sm">
+                <svg className="w-3.5 h-3.5 text-[#4DC035] flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+                Limited slots available each month
+              </li>
+            </ul>
           </div>
         </div>
       </section>
